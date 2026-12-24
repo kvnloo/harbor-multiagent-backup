@@ -39,5 +39,6 @@
 {"id":7477780266,"issue":23,"user":"dependabot[bot]","created_at":"2026-12-07T09:33:22Z","updated_at":"2026-12-07T09:33:22Z","html_url":"https://github.com/olamlabs/harbor-multiagent/pull/23#issuecomment-7477780266","body":"Superseded by #34."},
 {"id":7615636242,"issue":34,"user":"dependabot[bot]","created_at":"2026-12-11T09:10:07Z","updated_at":"2026-12-11T09:10:07Z","html_url":"https://github.com/olamlabs/harbor-multiagent/pull/34#issuecomment-7615636242","body":"Superseded by #37."},
 {"id":7693919451,"issue":37,"user":"dependabot[bot]","created_at":"2026-12-14T09:32:17Z","updated_at":"2026-12-14T09:32:17Z","html_url":"https://github.com/olamlabs/harbor-multiagent/pull/37#issuecomment-7693919451","body":"Superseded by #38."},
-{"id":7907695263,"issue":38,"user":"dependabot[bot]","created_at":"2026-12-21T09:30:36Z","updated_at":"2026-12-21T09:30:36Z","html_url":"https://github.com/olamlabs/harbor-multiagent/pull/38#issuecomment-7907695263","body":"Superseded by #42."}
+{"id":7907695263,"issue":38,"user":"dependabot[bot]","created_at":"2026-12-21T09:30:36Z","updated_at":"2026-12-21T09:30:36Z","html_url":"https://github.com/olamlabs/harbor-multiagent/pull/38#issuecomment-7907695263","body":"Superseded by #42."},
+{"id":8010921509,"issue":39,"user":"xa8zz","created_at":"2026-12-23T22:15:32Z","updated_at":"2026-12-23T22:15:32Z","html_url":"https://github.com/olamlabs/harbor-multiagent/pull/39#issuecomment-8010921509","body":"Thanks for the clean fix and tests! All CI checks passed and this is now merged into `main`."}
 ]
